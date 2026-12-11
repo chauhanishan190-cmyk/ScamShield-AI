@@ -1,0 +1,20 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset files
+datasets/
+
+# Secrets
+.env
+.env.*
+
+# Editor files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
